@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "dev": "set DEBUG=app:* & nodemon index.js",
-    "start": "node index.js"
+    "dev": "node init && set DEBUG=app:* & nodemon index.js",
+    "start": "node init && node index.js"
   },
   "keywords": [],
   "author": "",
